@@ -1,0 +1,13 @@
+# Godot
+.godot/
+export_credentials.cfg
+
+# Builds locais
+build/
+dist/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
